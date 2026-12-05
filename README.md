@@ -2,7 +2,7 @@
 
 Nalaro Class adalah LMS berbasis React untuk kelas, materi, diskusi, presensi, tugas, kuis mandiri, Nalaro Live, dan Learning Insights yang membaca perkembangan belajar dari evidence kelas.
 
-Live: [nalaroclass.pages.dev](https://nalaroclass.pages.dev). Status 2 Oktober 2026: **RELEASE CANDIDATE** dengan API dan browser produksi teruji; perangkat fisik/jaringan nyata serta kamera/GPS opsional belum diverifikasi. Lihat [laporan release, bukti tes, dan rollback](docs/production-release-2026-10.md).
+Live: [class.nalaro.digital](https://class.nalaro.digital). Status 2 Oktober 2026: **RELEASE CANDIDATE** dengan API dan browser produksi teruji; perangkat fisik/jaringan nyata serta kamera/GPS opsional belum diverifikasi. Lihat [laporan release, bukti tes, dan rollback](docs/production-release-2026-10.md).
 
 ## Arsitektur
 

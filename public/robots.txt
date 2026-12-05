@@ -5,4 +5,4 @@ Disallow: /student/
 Disallow: /profile
 Disallow: /onboarding
 Disallow: /quiz/play/
-Sitemap: https://nalaroclass.pages.dev/sitemap.xml
+Sitemap: https://class.nalaro.digital/sitemap.xml
