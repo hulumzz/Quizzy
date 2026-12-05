@@ -72,7 +72,7 @@ export default function Landing({ onEnterApp }) {
         </section>
         <section className="nlr-cta"><div className="nlr-wrap nlr-cta__inner"><span className="nlr-cta__asterisk" aria-hidden="true">✳</span><Reveal><h2>Besok belajar apa?<br /><em>Mulai dari sini.</em></h2><button type="button" className="nlr-action nlr-action--primary" onClick={onEnterApp}>Buka ruang belajarmu <ArrowUpRight size={22} /></button></Reveal><span className="nlr-cta__scribble" aria-hidden="true">↗</span></div></section>
       </main>
-      <footer className="nlr-footer"><div className="nlr-wrap nlr-footer__inner"><a href="#atas" aria-label="Nalaro Class, ke awal"><Brand /></a><p>Ruang untuk rasa ingin tahu.</p><span>© {new Date().getFullYear()} Nalaro Class</span></div></footer>
+      <footer className="nlr-footer"><div className="nlr-wrap nlr-footer__inner"><a href="#atas" aria-label="Nalaro Class, ke awal"><Brand /></a><p>Ruang untuk rasa ingin tahu.</p><span>© {new Date().getFullYear()} Nalaro Class · <a href="https://nalaro.digital/">Bagian dari Nalaro Digital</a></span></div></footer>
     </div>
   );
 }
